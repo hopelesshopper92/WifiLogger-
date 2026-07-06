@@ -1,0 +1,7 @@
+# ingest.py uses only the Python standard library (csv, re, datetime, pathlib).
+# No installation required for Python 3.8+.
+#
+# Optional: install these if you want to use the companion plot_runs.py script.
+pandas>=1.5
+matplotlib>=3.6
+scipy>=1.9

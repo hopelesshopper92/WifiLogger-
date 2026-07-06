@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+out/
+
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Experiment data and backups
+*.log
+*.csv
+*.txt
+*.bak
+*.zip
+
+# Un-ignore necessary files
+!/processor/requirements.txt
